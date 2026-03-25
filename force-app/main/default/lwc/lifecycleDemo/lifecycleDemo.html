@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="LWC Lifecycle Demo" >
+        <div class="slds-p-around_medium">
+            <p>{message}</p>
+
+            <lightning-button 
+                label="Trigger Error" 
+                onclick={causeError}
+                variant="destructive">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>
